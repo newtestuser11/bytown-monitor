@@ -1,0 +1,3 @@
+Q1: It is fine for this lab because we want Nagios to detect failures quickly. In production, a temporary network problem could cause a false alert. Multiple checks should be used to confirm the failure.
+
+Q2: Both services failed because the same web server was stopped. This shows that one problem can cause multiple alerts when services depend on the same server. We should find the main cause instead of treating each alert as a separate problem.
